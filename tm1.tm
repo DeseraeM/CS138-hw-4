@@ -1,4 +1,4 @@
-alphabet: {a,b,c}
+alphabet: {a,b,c,x}
 start: q0
 q0 (a -> x,S q1) (b -> b,R q0) (c -> c,R q0) (x -> x,R q0) (_ -> _,S q3)
 q1 (b -> x,S q2) (a -> a,R q1) (c -> c,R q1) (x -> x,R q1)
